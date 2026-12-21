@@ -44,8 +44,8 @@
       title: "Rina's Space"
     },
     {
-      url: "https://kissing.computer/",
-      title: "Kissing.Computer"
+      url: "https://agnes.love/",
+      title: "AgnesdotLove"
     },
     {
       url: "https://dolly.baby/",
@@ -100,7 +100,7 @@
       title: "athanasia"
     },
     {
-      url: "https://phillipsuk.org/",
+      url: "https://robin.phillipsuk.org/",
       title: "Robin Phillips"
     },
     {
@@ -118,5 +118,81 @@
     {
       url: "https://rice.place/",
       title: "riceplace"
+    },
+    {
+      url: "https://projectc190.net/",
+      title: "project c190"
+    },
+    {
+      url: "https://pearlitegates.com/",
+      title: "Pearlite Gates"
+    },
+    {
+      url: "https://ninacti0n.art/",
+      title: "NinAcTi0N"
+    },
+    {
+      url: "https://teslasp2.com/",
+      title: "Alex's Dumpster"
+    },
+    {
+      url: "https://callie.garden/",
+      title: "callie's webgarden"
+    },
+    {
+      url: "https://drns.dev/",
+      title: "drns.dev"
+    },
+    {
+      url: "https://kingdra.net/",
+      title: "kingdra.net"
+    },
+    {
+      url: "https://mechagic.pages.gay/",
+      title: "Mechagic's Celeboratory Party"
+    },
+    {
+      url: "https://guro.zip/",
+      title: "guro.zip"
+    },
+    {
+      url: "https://nullmi.space/",
+      title: "Nullmi"
+    },
+    {
+      url: "https://wulfpaper.net/",
+      title: "wulfpaper"
+    },
+    {
+      url: "https://bekianee.art/",
+      title: "Beki"
+    },
+    {
+      url: "https://joko.my.id/",
+      title: "Joko Ariyanto"
+    },
+    {
+      url: "https://brisray.com/utils/webrings.htm",
+      title: "Ray's Miscellany"
+    },
+    {
+      url: "https://cadnomori.net/",
+      title: "cadnomori"
+    },
+    {
+      url: "https://nowa.garden/",
+      title: "Nowa's Garden"
+    },
+    {
+      url: "https://risenforthefourthti.me/",
+      title: "Risen for the Fourth Time"
+    },
+    {
+      url: "https://byte21516.xyz/",
+      title: "byte21516"
+    },
+    {
+      url: "https://sevenivy.net/",
+      title: "postcards from ivy"
     },
   ];
