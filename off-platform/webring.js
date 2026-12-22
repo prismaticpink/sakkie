@@ -40,20 +40,12 @@
       title: "HAPPY END"
     },
     {
-      url: "https://riri.my/",
-      title: "Rina's Space"
-    },
-    {
       url: "https://agnes.love/",
       title: "AgnesdotLove"
     },
     {
       url: "https://dolly.baby/",
       title: "Doll's Dream"
-    },
-    {
-      url: "https://lollyrots.com/",
-      title: "Lollyrots"
     },
     {
       url: "https://claranguyen.me/",
